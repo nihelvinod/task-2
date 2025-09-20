@@ -1,0 +1,148 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    /* font-family:Arial, Helvetica, sans-serif ; */}
+.main{
+    display: flex;
+}
+.left {
+   width: 300px;
+  height: 100vh;
+  background-color: rgb(3, 122, 161);
+  color: white;
+  text-align: center;
+  padding-top: 20px;
+  position: fixed;
+
+}
+
+.left .h {
+     font-size: 24px;
+  margin-bottom: 20px;
+
+}
+
+.left li {
+    display: block;
+    padding: 10px;
+
+}
+.left ul {
+  list-style: none;
+  padding: 0;
+}
+
+
+.left h3 {
+    padding-top: 20px;
+    font-size: 20px;
+}
+
+.left a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+
+.left .h4 {
+    padding-top: 50px;
+}
+
+.right{
+    width: 100%;
+    height: 100vh;
+/* background-color: rgb(17, 233, 233); */
+  margin-left: 300px;
+  padding: 20px;
+}
+.right .pic1{
+   width: 1800px;
+   height: 400px;
+  /* max-width: 656px; */
+  /* height: auto;; */
+  margin: -20px;
+    flex:1;
+  display: block;
+}
+
+.main .pic2 {
+  width: 100%;
+  max-width: 400px;
+  margin-bottom: 10px;
+  display: inline;
+}
+.welcome h1 {
+  color: #0b6ea8;
+  margin-bottom: 20px;
+  margin-top: 50px;
+}
+.welcome p {
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+.about {
+   display: flex;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+.about .pic2 {
+  width: 40%;
+  border-radius: 5px;
+}
+.about h2 {
+  color: #0a66a3;
+  margin-bottom: 15px;
+}
+.about p {
+ margin-bottom: 10px;
+  color: #555;
+}
+.about .b{
+  background: #0a66a3;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+.about .b:hover {
+  background: #084c73;
+
+}
+.gr{
+   display: grid;
+    /* width: 100%; */
+    grid-template-columns: auto auto auto auto auto;
+    justify-content: space-between;
+    align-items: center;
+    /* height: 500px; */
+    /* background-color: aquamarine; */
+    /* padding-top: 86px; */
+    margin: 0px 42px;
+    padding-left: 1px;
+    padding-bottom: 20px;
+
+}
+.g h2{
+  color: #0a66a3;
+  margin-bottom: 20px;
+}
+.gr .c{
+    display: grid;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+.gr .c img{
+    width: 100%;
+    height: 200px;
+    border-radius: 5px;
+}
+.about .pic2{
+   padding-left: 30px;
+}
+.g h2{
+    padding-left: 40px;
+}
+.welcome h1,p{
+    padding-left: 30px;
+}
